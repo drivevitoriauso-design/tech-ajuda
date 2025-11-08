@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tech Ajuda - Inclusão Digital Comunitária</title>
+  <style>
+    /* ======== ESTILO GERAL ======== */
+    body {
+      font-family: 'Poppins', Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #f7faff;
+      color: #222;
+      line-height: 1.6;
+    }
+
+    /* ======== CABEÇALHO ======== */
+    header {
+      background-color: #1e5bd4;
+      color: white;
+      text-align: center;
+      padding: 1.5rem 1rem;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 2.2rem;
+    }
+
+    header p {
+      margin: 0.5rem 0 1rem;
+    }
+
+    nav {
+      margin-top: 0.5rem;
+    }
+
+    nav a {
+      color: white;
+      margin: 0 12px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    /* ======== CONTEÚDO ======== */
+    main {
+      max-width: 850px;
+      margin: 2rem auto;
+      background: white;
+      padding: 2rem;
+      border-radius: 12px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+
+    h2 {
+      color: #1e5bd4;
+      border-bottom: 2px solid #1e5bd4;
+      padding-bottom: 4px;
+    }
+
+    section {
+      margin-bottom: 2rem;
+    }
+
+    ul {
+      padding-left: 1.2rem;
+    }
+
+    /* ======== BOTÕES ======== */
+    .quiz-btn {
+      background-color: #1e5bd4;
+      color: white;
+      border: none;
+      padding: 10px 16px;
+      border-radius: 8px;
+      cursor: pointer;
+      font-weight: bold;
+      margin: 0.3rem;
+    }
+
+    .quiz-btn:hover {
+      background-color: #1649a1;
+    }
+
+    /* ======== QUIZ ======== */
+    .quiz {
+      background-color: #eef3ff;
+      padding: 1rem;
+      border-radius: 8px;
+    }
+
+    .question {
+      font-weight: bold;
+      margin-bottom: 0.5rem;
+    }
+
+    /* ======== LINKS DE DOWNLOAD ======== */
+    .downloads a {
+      display: block;
+      color: #1e5bd4;
+      font-weight: 600;
+      text-decoration: none;
+      margin: 0.5rem 0;
+    }
+
+    .downloads a:hover {
+      text-decoration: underline;
+    }
+
+    /* ======== RODAPÉ ======== */
+    footer {
+      text-align: center;
+      padding: 1.5rem;
+      background-color: #1e5bd4;
+      color: white;
+      margin-top: 3rem;
+      font-size: 0.9rem;
+      border-top: 3px solid #0f3a8a;
+    }
+
+    /* ======== RESPONSIVIDADE ======== */
+    @media (max-width: 600px) {
+      header h1 {
+        font-size: 1.7rem;
+      }
+      main {
+        padding: 1.2rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>🖥️ Tech Ajuda</h1>
+    <p>Inclusão Digital Comunitária</p>
+    <nav>
+      <a href="#inicio">Início</a>
+      <a href="#tutoriais">Tutoriais</a>
+      <a href="#seguranca">Segurança Digital</a>
+      <a href="#downloads">Downloads</a>
+    </nav>
+  </header>
+
+  <main id="inicio">
+    <section>
+      <h2>Bem-vindo ao Tech Ajuda</h2>
+      <p>Aprenda tecnologia de forma simples, gratuita e segura. O projeto <strong>Tech Ajuda</strong> foi criado para ensinar pessoas da comunidade a usar ferramentas digitais no dia a dia — como aplicativos, redes sociais e sites — com mais confiança e autonomia.</p>
+      <p><em>A tecnologia pode mudar vidas — e o primeiro passo começa aqui.</em></p>
+    </section>
+
+    <section id="tutoriais">
+      <h2>Tutoriais Práticos</h2>
+      <ul>
+        <li><strong>Como usar o WhatsApp:</strong> enviar mensagens, áudios, fotos e fazer chamadas de vídeo.</li>
+        <li><strong>Como criar um e-mail:</strong> passo a passo para usar o Gmail no celular ou computador.</li>
+        <li><strong>Como fazer videochamadas:</strong> usando WhatsApp, Meet ou Zoom.</li>
+        <li><strong>Como baixar aplicativos com segurança:</strong> cuidados com links falsos e apps perigosos.</li>
+      </ul>
+    </section>
+
+    <section id="seguranca">
+      <h2>Segurança Digital</h2>
+      <p>Manter a segurança online é essencial. Siga estas dicas simples para se proteger:</p>
+      <ul>
+        <li>Crie senhas fortes, com letras, números e símbolos.</li>
+        <li>Não compartilhe informações pessoais em redes sociais.</li>
+        <li>Desconfie de links e promoções suspeitas.</li>
+        <li>Ative a verificação em duas etapas sempre que possível.</li>
+      </ul>
+
+      <div class="quiz">
+        <p class="question">🔒 Quiz rápido: Você deve clicar em links enviados por desconhecidos?</p>
+        <button class="quiz-btn" onclick="responder(false)">Sim</button>
+        <button class="quiz-btn" onclick="responder(true)">Não</button>
+        <p id="resultado"></p>
+      </div>
+    </section>
+
+    <section id="downloads" class="downloads">
+      <h2>Materiais para Baixar</h2>
+      <p>Baixe guias gratuitos para aprender também offline:</p>
+      <a href="#">📘 Guia do WhatsApp (PDF)</a>
+      <a href="#">💻 Manual de Segurança Digital (PDF)</a>
+      <a href="#">📧 Como Criar Seu E-mail (PDF)</a>
+      <a href="#">🌐 Cuidados ao Navegar na Internet (PDF)</a>
+    </section>
+  </main>
+
+  <footer>
+    Desenvolvido por <strong>Maurício Manoel Gonçalves de Oliveira</strong><br>
+    Projeto de Extensão — Curso de Análise e Desenvolvimento de Sistemas — 2025
+  </footer>
+
+  <script>
+    function responder(correta) {
+      const resultado = document.getElementById("resultado");
+      if (correta) {
+        resultado.textContent = "✅ Correto! Nunca clique em links de desconhecidos.";
+        resultado.style.color = "green";
+      } else {
+        resultado.textContent = "⚠️ Errado. Links suspeitos podem conter golpes ou vírus.";
+        resultado.style.color = "red";
+      }
+    }
+  </script>
+</body>
+</html>
